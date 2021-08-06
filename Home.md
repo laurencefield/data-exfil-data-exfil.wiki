@@ -1,7 +1,7 @@
-Welcome to the data-exfil-data-exfil wiki!
-
 
 This is a text file from https://www.learningcontainer.com/sample-docx-file-for-testing/#15_MB_docx_file_download_3214_MB_12620_downloads to check SCB’s DLP rules as discussed with the DLP team today.
+
+None of this information is confidential or restricted and contains no client information, credit card numbers like 4300 9205 6543 3987 or names and addresses 
  
 Curabitur bibendum ante urna, sed blandit libero egestas id. Pellentesque rhoncus elit in lacus ultrices fringilla. Nam ac metus eu turpis mattis rutrum. Mauris mattis sem ex, facilisis molestie sapien luctus non. Vestibulum tincidunt urna at odio suscipit, vel congue felis cursus. Etiam tellus magna, egestas ac suscipit in, laoreet quis felis. Proin non orci id dui tincidunt egestas.
 Vestibulum eleifend, ligula a scelerisque vehicula, risus justo ultricies ligula, et interdum lorem ex eget ex. Duis dignissim lacus vitae velit laoreet, vitae placerat velit aliquet. Etiam eget mollis nulla, ac vehicula mi. Etiam non sollicitudin velit, imperdiet commodo mi. Fusce quis tellus tellus. Donec dictum euismod risus non tempus. Duis quis pellentesque nunc. Praesent elementum condimentum mollis.
